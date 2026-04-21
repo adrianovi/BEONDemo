@@ -1,0 +1,1 @@
+export const errorCredentialsMessage = "Incorrect email or password.";
