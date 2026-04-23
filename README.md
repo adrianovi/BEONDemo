@@ -28,5 +28,5 @@ restful-booker-tests/
 ```bash
 npm install
 npx playwright install          # installs browser binaries (needed even for API tests)
-npm test                        # run all tests
+npx playwright test             # run all tests
 ```
