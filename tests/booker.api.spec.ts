@@ -3,6 +3,7 @@ import { test } from "../Api/Fixture/ApiRequestFixture";
 import { Booking } from "../Api/Types/BookingType";
 
 test.describe("CRUD test cases for booking",  async () => {
+    test.describe.configure({ mode: 'serial' });
     let authToken: string;
     let createdBookingid: string;
     let createdBooking: Booking;
